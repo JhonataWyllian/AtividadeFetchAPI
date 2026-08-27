@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fae8ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 300px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+#relogio {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ef9dff;
+  margin-bottom: 15px;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #ddd;
+  margin: 20px 0;
+}
+
+#cidade {
+  font-size: 1.1rem;
+  margin: 0;
+  color: #000000;
+}
+
+#temperatura {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #000000;
+  margin-top: 8px;
+}
